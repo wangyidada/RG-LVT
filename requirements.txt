@@ -1,0 +1,10 @@
+torch
+monai
+pandas
+numpy<1.24
+matplotlib
+scikit-learn
+einops
+tensorboard
+opencv-python
+scipy
